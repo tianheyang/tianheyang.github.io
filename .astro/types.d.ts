@@ -203,6 +203,13 @@ declare module 'astro:content' {
   collection: "projects";
   data: InferEntrySchema<"projects">
 } & { render(): Render[".md"] };
+"hotlyne.md": {
+	id: "hotlyne.md";
+  slug: "hotlyne";
+  body: string;
+  collection: "projects";
+  data: InferEntrySchema<"projects">
+} & { render(): Render[".md"] };
 "mezze.md": {
 	id: "mezze.md";
   slug: "mezze";
