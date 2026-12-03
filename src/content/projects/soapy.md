@@ -2,7 +2,7 @@
 title: 'Soapy'
 year: 2019
 roles: [
-    'Sole contributor',
+    'Founder',
     'Branding & design',
     'Product strategy',
     'Full-stack development',
@@ -22,7 +22,7 @@ tertiaryImage:
     alt: 'Demo'
 ---
 ## Summary
-This project management SaaS for the window cleaning industry was a personal project designed to streamline the client acquisition process.
+This project management SaaS for the window cleaning industry was a personal project designed to streamline the client acquisition process. As the sole founder, I did everything myself: the brand, the product design, and the full stack.
 
 ## Technical Details
 Soapy features a reactive frontend built with React and React Router, pub/sub system in MeteorJS, and server-side functionality with Stripe integration in Node.js

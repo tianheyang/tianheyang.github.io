@@ -175,6 +175,13 @@ declare module 'astro:content' {
 
 	type ContentEntryMap = {
 		"projects": {
+"commercialscientific.md": {
+	id: "commercialscientific.md";
+  slug: "commercialscientific";
+  body: string;
+  collection: "projects";
+  data: InferEntrySchema<"projects">
+} & { render(): Render[".md"] };
 "designelement.md": {
 	id: "designelement.md";
   slug: "designelement";
@@ -217,6 +224,13 @@ declare module 'astro:content' {
   collection: "projects";
   data: InferEntrySchema<"projects">
 } & { render(): Render[".md"] };
+"mult-cult-edu.md": {
+	id: "mult-cult-edu.md";
+  slug: "mult-cult-edu";
+  body: string;
+  collection: "projects";
+  data: InferEntrySchema<"projects">
+} & { render(): Render[".md"] };
 "nationbuilder.md": {
 	id: "nationbuilder.md";
   slug: "nationbuilder";
@@ -255,6 +269,13 @@ declare module 'astro:content' {
 "territory.md": {
 	id: "territory.md";
   slug: "territory";
+  body: string;
+  collection: "projects";
+  data: InferEntrySchema<"projects">
+} & { render(): Render[".md"] };
+"time-value-money.md": {
+	id: "time-value-money.md";
+  slug: "time-value-money";
   body: string;
   collection: "projects";
   data: InferEntrySchema<"projects">

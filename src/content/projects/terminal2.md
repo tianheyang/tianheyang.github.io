@@ -2,7 +2,7 @@
 title: 'Terminal 2'
 year: 2014
 roles: [
-    'Sole contributor',
+    'Creator',
     'Branding & design',
     'Full-stack development',
     'Component library',

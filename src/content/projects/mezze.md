@@ -2,7 +2,7 @@
 title: 'Mezze'
 year: 2023
 roles: [
-    'Sole contributor',
+    'Creator',
     'Branding & design',
     'Product strategy',
     'Full-stack development',
@@ -22,4 +22,4 @@ tertiaryImage:
     alt: 'Demo'
 ---
 ## Summary
-[Mezze](https://www.figma.com/community/plugin/1206354900231909165) is a Figma plugin I created to help convert and export icons as React components. By converting and pushing changes directly to users' Git repos from within Figma, it streamlines and simplifies the tedious task of managing custom icon libraries.
+[Mezze](https://www.figma.com/community/plugin/1206354900231909165) is a Figma plugin I designed and built to help convert and export icons as React components. By converting and pushing changes directly to users' Git repos from within Figma, it streamlines and simplifies the tedious task of managing custom icon libraries.
